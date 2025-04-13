@@ -42,10 +42,7 @@ visionexercise/
     └── style.css
   </pre>
 
-  <h2>5. Optional: Clone Wiki Locally</h2>
-  <pre>git clone https://github.com/Onipsirc/visionexercise.wiki.git</pre>
-
-  <h2>6. Summary</h2>
+  <h2>5. Summary</h2>
   <table>
     <tr><th>Task</th><th>Status</th></tr>
     <tr><td>Enable API</td><td>✅</td></tr>
